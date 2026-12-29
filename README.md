@@ -85,6 +85,7 @@ Combines the operational rigor, deep networking acumen, and disaster-recovery in
 | 📋 **[cloud-migration-playbook](https://github.com/rahulgoyaldevops/cloud-migration-playbook)** | **19-App Enterprise Migration Factory**<br/>6R Rationalization, Cutover Window SOPs, Hypercare Framework | `Assessment` `Cutover` `Hypercare` | ![Active](https://img.shields.io/badge/19_Apps_Delivered-FF6F00?style=flat-square) |
 | 💰 **[azure-finops-governance-toolkit](https://github.com/rahulgoyaldevops/azure-finops-governance-toolkit)** | **FinOps & Policy-as-Code Toolkit**<br/>Automated VMSS Scheduling, Orphaned Disk Cleanup, Tagging Policy | `PowerShell` `Azure Policy` `FinOps` | ![Active](https://img.shields.io/badge/30%25%2B_Savings-00C853?style=flat-square) |
 | 🛡️ **[devsecops-cryptographic-resilience](https://github.com/rahulgoyaldevops/devsecops-cryptographic-resilience)** | **Cryptographic Resilience & Post-Mortem**<br/>Zero-Trust Web-PKI Gates, Entropy Scanners, Kyverno Admission | `Python` `Kyverno` `PKI` `Admission` | ![Active](https://img.shields.io/badge/Zero--Trust-623CE4?style=flat-square) |
+| 🐳 **[docker](https://github.com/rahulgoyaldevops/docker)** | **Production Docker Engineering Blueprint**<br/>Multi-stage Hardened Images, Non-Root, Read-Only Rootfs, Hadolint, Trivy, SBOM | `Docker` `Compose` `Hadolint` `Trivy` `SBOM` | [![CI](https://github.com/rahulgoyaldevops/docker/actions/workflows/docker-ci.yml/badge.svg)](https://github.com/rahulgoyaldevops/docker/actions/workflows/docker-ci.yml) |
 
 ---
 
